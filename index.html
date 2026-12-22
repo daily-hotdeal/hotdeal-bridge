@@ -167,17 +167,51 @@
     }
     .deal-bottom {
       display: flex;
-      align-items: baseline;
+      align-items: center;
       justify-content: space-between;
       gap: 8px;
+      margin-top: 2px;
+      flex-wrap: wrap;
+    }
+    .deal-price-group {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .deal-discount {
+      font-size: 13px;
+      font-weight: 800;
+      color: #fff;
+      background: #e53935;
+      padding: 2px 7px;
+      border-radius: 6px;
+      line-height: 1.3;
     }
     .deal-price {
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 800;
       color: var(--accent-dark);
+      letter-spacing: -0.02em;
+    }
+    .deal-origin {
+      font-size: 13px;
+      font-weight: 600;
+      color: #8b95a1;
+      text-decoration: line-through;
+      text-decoration-thickness: 1.5px;
+    }
+    .deal-origin-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #4e5968;
+      background: #f2f4f6;
+      padding: 2px 7px;
+      border-radius: 6px;
     }
     .deal-unit {
       font-size: 12px;
+      font-weight: 600;
       color: var(--muted);
     }
     .features {
@@ -268,7 +302,7 @@
     </header>
 
     <section class="hero">
-      <div class="pill">매일 최대 10건 · 알짜 특가만 엄선</div>
+      <div class="pill">매일 실시간 · 알짜 특가만 엄선</div>
       <h1>생수·라면·휴지,<br />싸게 뜬 날만 바로 알려드려요</h1>
       <p>복잡하게 최저가 검색하지 않아도 쿠팡·토스쇼핑에서 가격이 크게 내려간 딜만 골라 깔끔하게 정리해 드립니다. 별도 앱 설치나 회원가입 없이 바로 확인하실 수 있어요.</p>
       <a class="cta-primary" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer">
@@ -289,8 +323,12 @@
         </div>
         <div class="deal-name">쿠쿠 W8300 공기청정기 96.8㎡ (AC-28W20FWS, 화이트)</div>
         <div class="deal-bottom">
-          <span class="deal-price">159,980원</span>
-          <span class="deal-unit">평소 25~26만원대</span>
+          <div class="deal-price-group">
+            <span class="deal-discount">~38%↓</span>
+            <span class="deal-price">159,980원</span>
+            <span class="deal-origin">일반가 276,000원</span>
+          </div>
+          <span class="deal-origin-label">평소 25~26만원대</span>
         </div>
       </a>
 
@@ -301,8 +339,44 @@
         </div>
         <div class="deal-name">카프 실리콘 접이식 온수 포트 (KF-PEO1)</div>
         <div class="deal-bottom">
-          <span class="deal-price">19,500원</span>
-          <span class="deal-unit">일반가 29,800원</span>
+          <div class="deal-price-group">
+            <span class="deal-discount">35%↓</span>
+            <span class="deal-price">19,500원</span>
+            <span class="deal-origin">일반가 29,800원</span>
+          </div>
+          <span class="deal-origin-label">약 1만원 절약</span>
+        </div>
+      </a>
+
+      <a class="deal" href="https://link.coupang.com/a/jF9w1AT6ce" target="_blank" rel="noopener noreferrer">
+        <div class="deal-top">
+          <span class="deal-tag">간편식</span>
+          <span class="deal-store">쿠팡</span>
+        </div>
+        <div class="deal-name">삼진어묵 꼬치사각 (냉동), 1.016kg, 1개</div>
+        <div class="deal-bottom">
+          <div class="deal-price-group">
+            <span class="deal-discount">~34%↓</span>
+            <span class="deal-price">10,480원</span>
+            <span class="deal-origin">평소가 15,000~16,000원</span>
+          </div>
+          <span class="deal-origin-label">간만에 대폭 하락</span>
+        </div>
+      </a>
+
+      <a class="deal" href="https://toss.shopping/_m/jDnjKpg9" target="_blank" rel="noopener noreferrer">
+        <div class="deal-top">
+          <span class="deal-tag">위생/소모품</span>
+          <span class="deal-store">토스쇼핑</span>
+        </div>
+        <div class="deal-name">리버티 딥슬립 입는 오버나이트, 대형, 4매입 × 5팩</div>
+        <div class="deal-bottom">
+          <div class="deal-price-group">
+            <span class="deal-discount">64%↓</span>
+            <span class="deal-price">8,900원</span>
+            <span class="deal-origin">정가 24,500원</span>
+          </div>
+          <span class="deal-origin-label">1팩 1,780원 · 1매 445원</span>
         </div>
       </a>
 
@@ -313,8 +387,10 @@
         </div>
         <div class="deal-name">바른 돼지국밥 500g × 5개</div>
         <div class="deal-bottom">
-          <span class="deal-price">13,900원</span>
-          <span class="deal-unit">1팩 약 2,780원</span>
+          <div class="deal-price-group">
+            <span class="deal-price">13,900원</span>
+          </div>
+          <span class="deal-origin-label">1팩 약 2,780원</span>
         </div>
       </a>
 
@@ -325,8 +401,10 @@
         </div>
         <div class="deal-name">대상 루테인 플러스 30캡슐 × 6박스</div>
         <div class="deal-bottom">
-          <span class="deal-price">13,910원</span>
-          <span class="deal-unit">1박스 약 2,318원</span>
+          <div class="deal-price-group">
+            <span class="deal-price">13,910원</span>
+          </div>
+          <span class="deal-origin-label">1박스 약 2,318원</span>
         </div>
       </a>
 
@@ -337,8 +415,12 @@
         </div>
         <div class="deal-name">쟈니베어 군인핫팩 특대형 180g, 30개</div>
         <div class="deal-bottom">
-          <span class="deal-price">12,170원</span>
-          <span class="deal-unit">개당 약 406원</span>
+          <div class="deal-price-group">
+            <span class="deal-discount">52%↓</span>
+            <span class="deal-price">12,170원</span>
+            <span class="deal-origin">정가 25,140원</span>
+          </div>
+          <span class="deal-origin-label">개당 약 406원</span>
         </div>
       </a>
     </section>
@@ -355,7 +437,7 @@
       <div class="feat">
         <div class="feat-dot">2</div>
         <div>
-          <div class="feat-title">하루 10건 내외, 알림 피로 최소화</div>
+          <div class="feat-title">중복·품절 없이 실시간 알짜 특가만</div>
           <div class="feat-desc">무분별한 광고나 잡담 없이 꼭 필요한 생필품·간식·가전 위주로 올립니다.</div>
         </div>
       </div>
