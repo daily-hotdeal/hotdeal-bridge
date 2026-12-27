@@ -147,13 +147,24 @@
       border-radius: 14px;
       padding: 11px 14px 12px;
       display: grid;
-      grid-template-columns: 1fr auto;
+      grid-template-columns: 56px minmax(0, 1fr) auto;
       column-gap: 10px;
       row-gap: 2px;
       align-items: center;
     }
+    .deal-thumb {
+      grid-column: 1;
+      grid-row: 1 / 3;
+      width: 56px;
+      height: 56px;
+      border-radius: 11px;
+      object-fit: cover;
+      background: #f2f4f7;
+      border: 1px solid var(--line);
+      display: block;
+    }
     .deal-name {
-      grid-column: 1 / 3;
+      grid-column: 2 / 4;
       margin: 0;
       font-size: 14.5px;
       font-weight: 700;
@@ -162,6 +173,7 @@
       overflow-wrap: anywhere;
     }
     .deal-meta {
+      grid-column: 2;
       font-size: 12px;
       color: var(--muted);
       display: flex;
@@ -178,6 +190,7 @@
       font-size: 11.5px;
     }
     .deal-price {
+      grid-column: 3;
       font-size: 17px;
       font-weight: 800;
       color: var(--price);
@@ -317,6 +330,8 @@
     }
     footer.bottom p { margin: 0 0 4px; }
     @media (max-width: 380px) {
+      .deal { grid-template-columns: 50px minmax(0, 1fr) auto; }
+      .deal-thumb { width: 50px; height: 50px; }
       .deal-name { font-size: 14px; }
       .deal-price { font-size: 16px; }
       .business dl { grid-template-columns: 88px 1fr; }
@@ -345,7 +360,7 @@
 
     <h2 class="section-title">이번 주 가장 많이 본 특가 <small>1캔 254원</small></h2>
     <section class="deals">
-      <article class="deal" style="border-color:#fed7aa;background:#fffaf5;">
+      <article class="deal" style="border-color:#fed7aa;background:#fffaf5;"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">초정탄산수, 190ml, 30개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.21</span><span style="font-weight:700;color:#c2410c;background:#fff2e8;border-radius:6px;padding:1px 6px;">1캔 약 254원</span></div>
         <div class="deal-price"><small>안내 가격</small>7,630원</div>
@@ -355,53 +370,53 @@
     <h2 class="section-title">어제(12월 27일) 올라온 특가 <small>16건</small></h2>
     <p class="list-note">아래 가격은 각 상품 정보가 올라온 시점의 안내 가격입니다. 지금 시점의 실제 판매가와 다를 수 있어요.</p>
     <section class="deals">
-      <article class="deal"><h3 class="deal-name">잔스포츠 하프 파인트 백팩</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>16,800원</div></article>
-      <article class="deal"><h3 class="deal-name">라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>19,900원</div></article>
-      <article class="deal"><h3 class="deal-name">셰프애찬 청양 맵짤이, 225g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>9,900원</div></article>
-      <article class="deal"><h3 class="deal-name">도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>3,480원</div></article>
-      <article class="deal"><h3 class="deal-name">할리스 시그니처 아메리카노, 550ml, 6개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>8,300원</div></article>
-      <article class="deal"><h3 class="deal-name">트윅스 미니스 초코바, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>12,170원</div></article>
-      <article class="deal"><h3 class="deal-name">천하장사 오리지날 간식 소시지, 990g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>14,770원</div></article>
-      <article class="deal"><h3 class="deal-name">더미식 황태콩나물국, 350g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>4,000원</div></article>
-      <article class="deal"><h3 class="deal-name">페페브루노 엑스트라버진 올리브 오일, 1L, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>13,760원</div></article>
-      <article class="deal"><h3 class="deal-name">삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>16,400원</div></article>
-      <article class="deal"><h3 class="deal-name">돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>47,000원</div></article>
-      <article class="deal"><h3 class="deal-name">지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>58,120원</div></article>
-      <article class="deal"><h3 class="deal-name">누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>9,800원</div></article>
-      <article class="deal"><h3 class="deal-name">신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>23,940원</div></article>
-      <article class="deal"><h3 class="deal-name">해찬들 구수한 가정식 집된장, 3kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>12,060원</div></article>
-      <article class="deal"><h3 class="deal-name">귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>14,000원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/jansport.jpg" alt="잔스포츠 하프 파인트 백팩" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">잔스포츠 하프 파인트 백팩</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>16,800원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/towel.jpg" alt="라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>19,900원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/mapjjal.jpg" alt="셰프애찬 청양 맵짤이, 225g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">셰프애찬 청양 맵짤이, 225g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>9,900원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/dove.jpg" alt="도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>3,480원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/hollys.jpg" alt="할리스 시그니처 아메리카노, 550ml, 6개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">할리스 시그니처 아메리카노, 550ml, 6개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>8,300원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/twix.jpg" alt="트윅스 미니스 초코바, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">트윅스 미니스 초코바, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>12,170원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/sausage.jpg" alt="천하장사 오리지날 간식 소시지, 990g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">천하장사 오리지날 간식 소시지, 990g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>14,770원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/soup.jpg" alt="더미식 황태콩나물국, 350g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">더미식 황태콩나물국, 350g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>4,000원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/oliveoil.jpg" alt="페페브루노 엑스트라버진 올리브 오일, 1L, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">페페브루노 엑스트라버진 올리브 오일, 1L, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>13,760원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/buldak.jpg" alt="삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>16,400원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/dolce.jpg" alt="돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>47,000원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/gshock.jpg" alt="지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>58,120원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/warmer.jpg" alt="누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>9,800원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/beefset.jpg" alt="신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>23,940원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/doenjang.jpg" alt="해찬들 구수한 가정식 집된장, 3kg, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">해찬들 구수한 가정식 집된장, 3kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>12,060원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/keyring.jpg" alt="귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>안내 가격</small>14,000원</div></article>
     </section>
 
     <h2 class="section-title">전날(12월 26일) 올라온 특가 <small>6건</small></h2>
     <p class="list-note">아래 가격은 각 상품 정보가 올라온 시점의 안내 가격입니다. 지금 시점의 실제 판매가와 다를 수 있어요.</p>
     <section class="deals">
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/bread.jpg" alt="키즈웰 밀크 브레드 24p, 768g, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">키즈웰 밀크 브레드 24p, 768g, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>9,860원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/potatostick.jpg" alt="오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>7,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/hymune.jpg" alt="하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>19,360원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/egg.jpg" alt="일상미당 구운란, 대란, 30구, 2세트" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">일상미당 구운란, 대란, 30구, 2세트</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>14,935원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/dishwash.jpg" alt="스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>9,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/massager.jpg" alt="제스파 허리안 프로 마사지기 ZP5824, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">제스파 허리안 프로 마사지기 ZP5824, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
         <div class="deal-price"><small>안내 가격</small>47,800원</div>
@@ -410,42 +425,42 @@
 
     <h2 class="section-title">어제(12월 25일) 올라온 특가 <small>8건</small></h2>
     <section class="deals">
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/yukgaejang.jpg" alt="비비고 육개장, 500g, 10개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">비비고 육개장, 500g, 10개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>24,160원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/kanu.jpg" alt="카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>11,400원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/cocopalm.jpg" alt="코코팜 피치핑크 복숭아, 340ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">코코팜 피치핑크 복숭아, 340ml, 24개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>11,600원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/bichobi.jpg" alt="오리온 비쵸비 비스켓, 125g, 8개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">오리온 비쵸비 비스켓, 125g, 8개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>16,060원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/mise.jpg" alt="미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>9,130원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/kimchi.jpg" alt="맛장군 배추 포기김치, 3kg, 1박스" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">맛장군 배추 포기김치, 3kg, 1박스</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>11,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/toothpaste.jpg" alt="센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>15,380원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/hario.jpg" alt="HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
         <div class="deal-price"><small>안내 가격</small>12,860원</div>
@@ -454,82 +469,82 @@
 
     <h2 class="section-title">이번 주에 올라온 특가 <small>12월 21~24일</small></h2>
     <section class="deals">
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/sbux.jpg" alt="스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
         <div class="deal-price"><small>안내 가격</small>22,860원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/britz.jpg" alt="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
         <div class="deal-price"><small>안내 가격</small>27,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/narangd.jpg" alt="나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
         <div class="deal-price"><small>안내 가격</small>19,270원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/soysauce.jpg" alt="햇살담은 국간장, 1.7L, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">햇살담은 국간장, 1.7L, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
         <div class="deal-price"><small>안내 가격</small>2,710원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/bulgogi.jpg" alt="요리락 양념 소불고기 (냉장), 1kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">요리락 양념 소불고기 (냉장), 1kg, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
         <div class="deal-price"><small>안내 가격</small>13,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/pepsi.jpg" alt="펩시 콜라, 210ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">펩시 콜라, 210ml, 30개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
         <div class="deal-price"><small>안내 가격</small>9,890원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/gomgom.jpg" alt="곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
         <div class="deal-price"><small>안내 가격</small>5,770원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/humidifier.jpg" alt="쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
         <div class="deal-price"><small>안내 가격</small>61,800원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/laroche.jpg" alt="라로슈포제 시카플라스트 밤 B5, 100ml, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">라로슈포제 시카플라스트 밤 B5, 100ml, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
         <div class="deal-price"><small>안내 가격</small>18,350원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/sparkle.jpg" alt="스파클 생수, 무라벨, 1L, 24개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">스파클 생수, 무라벨, 1L, 24개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
         <div class="deal-price"><small>안내 가격</small>7,060원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/samjin.jpg" alt="삼진어묵 꼬치사각 (냉동), 1.016kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">삼진어묵 꼬치사각 (냉동), 1.016kg, 1개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
         <div class="deal-price"><small>안내 가격</small>10,480원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/liberty.jpg" alt="리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
         <div class="deal-price"><small>안내 가격</small>8,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/philips.jpg" alt="필립스 블렌더 3000 시리즈, HR2041/01" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">필립스 블렌더 3000 시리즈, HR2041/01</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
         <div class="deal-price"><small>안내 가격</small>29,110원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">초정탄산수, 190ml, 30개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
         <div class="deal-price"><small>안내 가격</small>7,630원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/acv.jpg" alt="슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
         <div class="deal-price"><small>안내 가격</small>16,900원</div>
       </article>
-      <article class="deal">
+      <article class="deal"><img class="deal-thumb" src="thumbs/toothbrush.jpg" alt="파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트</h3>
         <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
         <div class="deal-price"><small>안내 가격</small>9,600원</div>
