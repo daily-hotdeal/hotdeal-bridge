@@ -17,6 +17,8 @@
       --accent: #1f6f4a;
       --accent-soft: #eaf5ef;
       --price: #c2410c;
+      --kakao: #fee500;
+      --kakao-ink: #191919;
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
@@ -298,6 +300,33 @@
       text-decoration: none;
     }
     .optional a.sub-link:active { background: #f2f4f7; }
+    .cta-primary {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 15px 12px;
+      border-radius: 13px;
+      background: var(--kakao);
+      color: var(--kakao-ink);
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      transition: transform 0.1s ease, filter 0.15s ease;
+    }
+    .cta-primary:active { transform: scale(0.99); filter: brightness(0.97); }
+    .cta-note { margin-top: 8px; text-align: center; font-size: 12px; color: var(--muted); }
+    .cta-mid {
+      margin-top: 22px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 15px 16px;
+    }
+    .cta-mid h2 { margin: 0 0 4px; font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
+    .cta-mid p { margin: 0 0 10px; font-size: 12.5px; color: var(--muted); }
     .business {
       margin-top: 22px;
       background: var(--card);
@@ -352,7 +381,7 @@
     </header>
 
     <section class="intro">
-      <span class="date-line">2026년 12월 28일 일요일 기준</span>
+      <span class="date-line">2026년 12월 28일 월요일 기준</span>
       <h1>가격이 내려간 생필품 특가, 오늘 올라온 것들부터 정리했습니다</h1>
       <p>에브리팜이 온라인몰에서 가격이 내려간 상품만 골라 상품명·구성·핫딜가·날짜를 함께 정리하는 정보 페이지입니다. 로그인이나 회원가입 없이 바로 보실 수 있습니다.</p>
       <div class="operator-line"><strong>운영사: 에브리팜</strong> · 이 페이지는 상품 판매가 아닌 할인 정보 안내 페이지입니다.</div>
@@ -388,7 +417,14 @@
       <article class="deal"><img class="deal-thumb" src="thumbs/keyring.jpg" alt="귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>14,000원</div></article>
     </section>
 
-    <h2 class="section-title">전날(12월 26일) 올라온 특가 <small>6건</small></h2>
+    <section class="cta-mid">
+      <h2>매일 뜨는 특가, 카톡으로 먼저 받아보세요</h2>
+      <p>이 페이지에 정리한 특가를 카카오톡 알림방에서 하루 15건 안팎으로 보내드려요. 알림을 꺼두고 필요할 때만 확인하셔도 됩니다.</p>
+      <a class="cta-primary" data-hit="mid" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer">💬 초특가 핫딜 알림방 (3번방) 무료 입장하기</a>
+      <div class="cta-note">가입·로그인 없이 바로 입장 · 언제든 나가기 가능 · 잡담 없는 알림 전용방</div>
+    </section>
+
+    <h2 class="section-title">12월 26일 올라온 특가 <small>6건</small></h2>
     <p class="list-note">아래 가격은 각 상품 정보가 올라온 시점의 핫딜가입니다. 지금 시점의 실제 판매가와 다를 수 있어요.</p>
     <section class="deals">
       <article class="deal"><img class="deal-thumb" src="thumbs/bread.jpg" alt="키즈웰 밀크 브레드 24p, 768g, 1개" width="56" height="56" loading="lazy" decoding="async" />
@@ -423,7 +459,7 @@
       </article>
     </section>
 
-    <h2 class="section-title">어제(12월 25일) 올라온 특가 <small>8건</small></h2>
+    <h2 class="section-title">12월 25일 올라온 특가 <small>8건</small></h2>
     <section class="deals">
       <article class="deal"><img class="deal-thumb" src="thumbs/yukgaejang.jpg" alt="비비고 육개장, 500g, 10개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">비비고 육개장, 500g, 10개</h3>
@@ -621,7 +657,8 @@
     <section class="optional">
       <h2>실시간 새 글 알림을 받고 싶다면 (선택)</h2>
       <p>이 페이지의 특가 정보는 위에서 모두 보실 수 있고, 알림을 받으려면 카카오톡 오픈채팅방을 선택적으로 이용할 수 있어요. 로그인 계정이 없어도 이 페이지를 보시는 데에는 아무런 지장이 없습니다.</p>
-      <a class="sub-link" data-hit="bottom" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer">카카오톡 오픈채팅 알림방 주소 보기</a>
+      <a class="cta-primary" data-hit="bottom" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer">💬 초특가 핫딜 알림방 (3번방) 무료 입장하기</a>
+      <div class="cta-note">가입·로그인 없이 바로 입장 · 언제든 나가기 가능 · 잡담 없는 알림 전용방</div>
     </section>
 
     <section class="business">
