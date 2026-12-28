@@ -3,303 +3,130 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F2F4F6" />
   <title>오늘의 생필품 특가 정보 (2026.12.28 기준) | 에브리팜</title>
   <meta name="description" content="에브리팜이 매일 온라인몰에서 가격이 내려간 생필품·간식·생활용품 할인 정보를 상품명·구성·핫딜가·날짜와 함께 정리하는 정보 페이지입니다. 로그인·회원가입 없이 바로 볼 수 있습니다." />
   <meta property="og:title" content="오늘의 생필품 특가 정보 | 에브리팜" />
   <meta property="og:description" content="2026.12.28 기준, 가격이 내려간 생필품·간식·생활용품 특가를 상품명·구성·핫딜가·날짜로 정리했습니다." />
   <style>
     :root {
-      --bg: #f6f7f9;
-      --card: #ffffff;
-      --ink: #1f2329;
-      --muted: #667085;
-      --line: #eaecf0;
-      --accent: #1f6f4a;
-      --accent-soft: #eaf5ef;
-      --price: #c2410c;
-      --kakao: #fee500;
+      --bg: #F2F4F6;
+      --card: #FFFFFF;
+      --ink: #191F28;
+      --body: #4E5968;
+      --muted: #8B95A1;
+      --line: #E5E8EB;
+      --blue: #3182F6;
+      --blue-soft: #E8F3FF;
+      --blue-line: #D3E5FF;
+      --kakao: #FEE500;
       --kakao-ink: #191919;
+      --shadow: 0 1px 2px rgba(25, 31, 40, 0.04), 0 4px 12px rgba(25, 31, 40, 0.04);
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
       background: var(--bg);
       color: var(--ink);
       line-height: 1.5;
+      letter-spacing: -0.01em;
+      word-break: keep-all;
       -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
     }
     .wrap {
       max-width: 560px;
       margin: 0 auto;
-      padding: 16px 14px 40px;
+      padding: 14px 16px 44px;
     }
     header.top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 9px;
+      gap: 10px;
       min-width: 0;
     }
     .badge-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--accent);
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--blue);
       color: #fff;
       display: grid;
       place-items: center;
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 800;
       flex: none;
+      box-shadow: 0 4px 10px rgba(49, 130, 246, 0.25);
     }
     .brand-name {
       font-size: 16px;
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.25;
+      color: var(--ink);
     }
     .brand-sub {
       font-size: 12px;
       color: var(--muted);
-      line-height: 1.3;
+      line-height: 1.35;
     }
     .operator-chip {
       flex: none;
       font-size: 12px;
       font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid #cfe5d8;
-      padding: 5px 9px;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 6px 10px;
       border-radius: 999px;
       white-space: nowrap;
     }
-    .intro {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 16px 16px 14px;
-      margin-bottom: 6px;
-    }
-    .intro .date-line {
+    .intro { margin-bottom: 14px; }
+    .date-line {
       display: inline-block;
       font-size: 12px;
       font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 3px 9px;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
     h1 {
-      margin: 0 0 6px;
-      font-size: 21px;
-      line-height: 1.32;
+      margin: 0 0 8px;
+      font-size: 22px;
+      line-height: 1.34;
+      font-weight: 800;
       letter-spacing: -0.03em;
+      color: var(--ink);
     }
     .intro p {
       margin: 0;
-      font-size: 13.5px;
-      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--body);
     }
     .intro .operator-line {
       margin-top: 10px;
-      padding-top: 10px;
-      border-top: 1px dashed var(--line);
-      font-size: 13px;
-      color: var(--ink);
-    }
-    .intro .operator-line strong { font-weight: 800; }
-    .section-title {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 8px;
-      margin: 22px 2px 9px;
-      font-size: 16px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-    }
-    .section-title small {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--muted);
-      flex: none;
-    }
-    .list-note {
-      margin: 0 2px 10px;
       font-size: 12.5px;
       color: var(--muted);
+      line-height: 1.5;
     }
-    .deals {
-      display: grid;
-      gap: 8px;
-    }
-    .deal {
+    .intro .operator-line strong { font-weight: 700; color: var(--body); }
+    .cta-card {
       background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      padding: 11px 14px 12px;
-      display: grid;
-      grid-template-columns: 56px minmax(0, 1fr) auto;
-      column-gap: 10px;
-      row-gap: 2px;
-      align-items: center;
+      border-radius: 20px;
+      padding: 10px 10px 12px;
+      box-shadow: var(--shadow);
     }
-    .deal-thumb {
-      grid-column: 1;
-      grid-row: 1 / 3;
-      width: 56px;
-      height: 56px;
-      border-radius: 11px;
-      object-fit: cover;
-      background: #f2f4f7;
-      border: 1px solid var(--line);
-      display: block;
-    }
-    .deal-name {
-      grid-column: 2 / 4;
-      margin: 0;
-      font-size: 14.5px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      line-height: 1.4;
-      overflow-wrap: anywhere;
-    }
-    .deal-meta {
-      grid-column: 2;
-      font-size: 12px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-    .deal-date {
-      font-weight: 700;
-      color: #475467;
-      background: #f2f4f7;
-      border-radius: 6px;
-      padding: 1px 6px;
-      font-size: 11.5px;
-    }
-    .deal-price {
-      grid-column: 3;
-      font-size: 17px;
-      font-weight: 800;
-      color: var(--price);
-      letter-spacing: -0.02em;
-      white-space: nowrap;
-      justify-self: end;
-    }
-    .deal-price small {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--muted);
-      margin-right: 4px;
-    }
-    .panel {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 14px 16px;
-    }
-    .feature {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      padding: 8px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .feature:first-child { padding-top: 0; }
-    .feature:last-child { border-bottom: 0; padding-bottom: 0; }
-    .feat-dot {
-      width: 22px;
-      height: 22px;
-      border-radius: 7px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: 12px;
-      font-weight: 800;
-      flex: none;
-      margin-top: 1px;
-    }
-    .feat-title {
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .feat-desc {
-      font-size: 13px;
-      color: var(--muted);
-    }
-    details.faq-item {
-      padding: 11px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    details.faq-item:first-child { padding-top: 0; }
-    details.faq-item:last-child { border-bottom: 0; padding-bottom: 0; }
-    details.faq-item summary {
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    details.faq-item p {
-      margin: 7px 0 0;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .caution {
-      background: #fffbeb;
-      border: 1px solid #fde68a;
-      border-radius: 16px;
-      padding: 13px 16px;
-      font-size: 13px;
-      color: #713f12;
-    }
-    .caution strong { display: block; font-size: 14px; margin-bottom: 4px; color: #5c330c; }
-    .caution ul { margin: 0; padding-left: 18px; }
-    .caution li { margin: 3px 0; }
-    .optional {
-      margin-top: 22px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 15px 16px;
-    }
-    .optional h2 {
-      margin: 0 0 6px;
-      font-size: 14px;
-      font-weight: 800;
-      color: #344054;
-      letter-spacing: -0.01em;
-    }
-    .optional p {
-      margin: 0 0 10px;
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-    .optional a.sub-link {
-      display: inline-block;
-      font-size: 13px;
-      font-weight: 600;
-      color: #475467;
-      background: #f9fafb;
-      border: 1px solid #d0d5dd;
-      border-radius: 10px;
-      padding: 9px 12px;
-      text-decoration: none;
-    }
-    .optional a.sub-link:active { background: #f2f4f7; }
     .cta-primary {
       display: flex;
       align-items: center;
@@ -308,7 +135,7 @@
       width: 100%;
       min-height: 64px;
       box-sizing: border-box;
-      padding: 18px 16px;
+      padding: 18px 12px;
       border-radius: 16px;
       background: var(--kakao);
       color: var(--kakao-ink);
@@ -318,55 +145,299 @@
       text-align: center;
       text-decoration: none;
       letter-spacing: -0.02em;
-      box-shadow: 0 6px 16px rgba(254, 229, 0, 0.5), 0 2px 6px rgba(25, 25, 25, 0.14);
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(254, 229, 0, 0.45), 0 2px 6px rgba(25, 25, 25, 0.12);
       transition: transform 0.1s ease, filter 0.15s ease;
     }
     .cta-primary:active { transform: scale(0.99); filter: brightness(0.97); }
-    .cta-note { margin-top: 10px; text-align: center; font-size: 12.5px; color: var(--muted); }
-    .cta-top {
-      margin: 12px 0 4px;
-      background: var(--card);
-      border: 1px solid #fde68a;
-      border-radius: 16px;
-      padding: 12px 10px 12px;
-      box-shadow: 0 2px 10px rgba(254, 229, 0, 0.18);
+    .cta-note {
+      margin-top: 10px;
+      padding: 0 4px;
+      text-align: center;
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: var(--muted);
     }
-    .business {
-      margin-top: 22px;
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 24px 2px 10px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .section-title small {
+      flex: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 4px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      letter-spacing: -0.01em;
+    }
+    .list-note {
+      margin: 0 2px 10px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    .deals {
+      display: grid;
+      gap: 8px;
+    }
+    .deal {
       background: var(--card);
-      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 12px 14px;
+      display: grid;
+      grid-template-columns: 60px minmax(0, 1fr) auto;
+      column-gap: 12px;
+      row-gap: 2px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    .deal-thumb {
+      grid-column: 1;
+      grid-row: 1 / 3;
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      object-fit: cover;
+      background: var(--bg);
+      display: block;
+    }
+    .deal-name {
+      grid-column: 2 / 4;
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.4;
+      color: var(--ink);
+      overflow-wrap: anywhere;
+    }
+    .deal-meta {
+      grid-column: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .deal-date { font-weight: 500; color: var(--muted); }
+    .chip {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      background: var(--blue-soft);
+      border-radius: 6px;
+      padding: 2px 7px;
+      white-space: nowrap;
+    }
+    .deal-price {
+      grid-column: 3;
+      justify-self: end;
+      white-space: nowrap;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--blue);
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .deal-price small {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-right: 4px;
+      letter-spacing: 0;
+    }
+    .deal-price .won {
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-left: 1px;
+    }
+    .deal-hero {
+      grid-template-columns: 72px minmax(0, 1fr) auto;
+      padding: 16px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F4F9FF 100%);
+      border: 1px solid var(--blue-line);
+      box-shadow: 0 8px 20px rgba(49, 130, 246, 0.10);
+    }
+    .deal-hero .deal-thumb {
+      width: 72px;
+      height: 72px;
       border-radius: 16px;
-      padding: 15px 16px;
+    }
+    .deal-hero .deal-name {
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .deal-hero .deal-price { font-size: 22px; }
+    .deal-hero .deal-price .won { font-size: 16px; }
+    .panel {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 4px 18px;
+      box-shadow: var(--shadow);
+    }
+    .feature {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid #F2F4F6;
+    }
+    .feature:last-child { border-bottom: 0; }
+    .feat-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 9px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex: none;
+      margin-top: 1px;
+    }
+    .feat-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+    .feat-desc {
+      margin-top: 2px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--body);
+    }
+    details.faq-item {
+      padding: 15px 0;
+      border-bottom: 1px solid #F2F4F6;
+    }
+    details.faq-item:last-child { border-bottom: 0; }
+    details.faq-item summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "";
+      flex: none;
+      width: 8px;
+      height: 8px;
+      border-right: 2px solid var(--muted);
+      border-bottom: 2px solid var(--muted);
+      transform: rotate(45deg);
+      margin-right: 4px;
+      transition: transform 0.15s ease;
+    }
+    details.faq-item[open] summary::after { transform: rotate(225deg); }
+    details.faq-item p {
+      margin: 8px 0 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--body);
+    }
+    .caution {
+      background: #FFF8E6;
+      border: 1px solid #FFE7A6;
+      border-radius: 20px;
+      padding: 16px 18px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #5A4200;
+    }
+    .caution strong {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: #3D2E00;
+    }
+    .caution ul { margin: 0; padding-left: 18px; }
+    .caution li { margin: 3px 0; }
+    .optional {
+      margin-top: 26px;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 18px 16px 16px;
+      box-shadow: var(--shadow);
+    }
+    .optional h2 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .optional p {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--body);
+    }
+    .optional .cta-note { padding: 0; }
+    .business {
+      margin-top: 26px;
+      background: var(--card);
+      border-radius: 20px;
+      padding: 18px 16px;
+      box-shadow: var(--shadow);
     }
     .business h2 {
-      margin: 0 0 8px;
-      font-size: 14px;
+      margin: 0 0 12px;
+      font-size: 14.5px;
       font-weight: 800;
       letter-spacing: -0.01em;
+      color: var(--ink);
     }
     .business dl {
       margin: 0;
       display: grid;
-      grid-template-columns: 96px 1fr;
-      gap: 5px 8px;
+      grid-template-columns: 94px 1fr;
+      gap: 8px 10px;
       font-size: 12.5px;
+      line-height: 1.5;
     }
-    .business dt { color: var(--muted); font-weight: 600; }
-    .business dd { margin: 0; color: var(--ink); overflow-wrap: anywhere; }
-    .business dd strong { font-weight: 800; }
+    .business dt { color: var(--muted); font-weight: 500; }
+    .business dd { margin: 0; color: var(--body); overflow-wrap: anywhere; }
+    .business dd strong { font-weight: 800; color: var(--ink); }
     footer.bottom {
-      margin-top: 16px;
-      padding: 0 4px;
+      margin-top: 22px;
+      padding: 0 8px;
+      text-align: center;
       font-size: 11.5px;
       color: var(--muted);
       line-height: 1.65;
     }
     footer.bottom p { margin: 0 0 4px; }
-    @media (max-width: 380px) {
-      .deal { grid-template-columns: 50px minmax(0, 1fr) auto; }
-      .deal-thumb { width: 50px; height: 50px; }
-      .deal-name { font-size: 14px; }
+    footer.bottom strong { color: var(--body); }
+    @media (max-width: 350px) {
+      .deal { grid-template-columns: 52px minmax(0, 1fr) auto; padding: 12px; column-gap: 10px; }
+      .deal-thumb { width: 52px; height: 52px; border-radius: 12px; }
       .deal-price { font-size: 16px; }
+      .cta-primary { font-size: 17px; padding: 18px 8px; }
       .business dl { grid-template-columns: 88px 1fr; }
     }
   </style>
@@ -378,7 +449,7 @@
         <div class="badge-icon">팜</div>
         <div>
           <div class="brand-name">에브리팜 특가 정보</div>
-          <div class="brand-sub">생활 속 생필품·간식·생활용품 할인 정리</div>
+          <div class="brand-sub">생필품·간식·생활용품 할인 정리</div>
         </div>
       </div>
       <span class="operator-chip">운영: 에브리팜</span>
@@ -391,202 +462,77 @@
       <div class="operator-line"><strong>운영사: 에브리팜</strong> · 이 페이지는 상품 판매가 아닌 할인 정보 안내 페이지입니다.</div>
     </section>
 
-    <section class="cta-top" aria-label="카카오톡 알림방 입장">
+    <section class="cta-card" aria-label="카카오톡 알림방 입장">
       <a class="cta-primary" data-hit="top" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer">💬 핫딜 알림방 무료 입장하기</a>
       <div class="cta-note">가입·로그인 없이 바로 입장 · 언제든 나가기 가능 · 잡담 없는 알림 전용방</div>
     </section>
 
     <h2 class="section-title">이번 주 가장 많이 본 특가 <small>1캔 254원</small></h2>
     <section class="deals">
-      <article class="deal" style="border-color:#fed7aa;background:#fffaf5;"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">초정탄산수, 190ml, 30개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.21</span><span style="font-weight:700;color:#c2410c;background:#fff2e8;border-radius:6px;padding:1px 6px;">1캔 약 254원</span></div>
-        <div class="deal-price"><small>핫딜가</small>7,630원</div>
-      </article>
+      <article class="deal deal-hero"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="72" height="72" loading="lazy" decoding="async" /><h3 class="deal-name">초정탄산수, 190ml, 30개</h3><div class="deal-meta"><span class="deal-date">2026.12.21</span><span class="chip">1캔 약 254원</span></div><div class="deal-price"><small>핫딜가</small>7,630<span class="won">원</span></div></article>
     </section>
 
     <h2 class="section-title">어제(12월 27일) 올라온 특가 <small>16건</small></h2>
     <p class="list-note">아래 가격은 각 상품 정보가 올라온 시점의 핫딜가입니다. 지금 시점의 실제 판매가와 다를 수 있어요.</p>
     <section class="deals">
-      <article class="deal"><img class="deal-thumb" src="thumbs/jansport.jpg" alt="잔스포츠 하프 파인트 백팩" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">잔스포츠 하프 파인트 백팩</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>16,800원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/towel.jpg" alt="라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>19,900원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/mapjjal.jpg" alt="셰프애찬 청양 맵짤이, 225g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">셰프애찬 청양 맵짤이, 225g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>9,900원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/dove.jpg" alt="도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>3,480원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/hollys.jpg" alt="할리스 시그니처 아메리카노, 550ml, 6개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">할리스 시그니처 아메리카노, 550ml, 6개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>8,300원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/twix.jpg" alt="트윅스 미니스 초코바, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">트윅스 미니스 초코바, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>12,170원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/sausage.jpg" alt="천하장사 오리지날 간식 소시지, 990g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">천하장사 오리지날 간식 소시지, 990g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>14,770원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/soup.jpg" alt="더미식 황태콩나물국, 350g, 2개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">더미식 황태콩나물국, 350g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>4,000원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/oliveoil.jpg" alt="페페브루노 엑스트라버진 올리브 오일, 1L, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">페페브루노 엑스트라버진 올리브 오일, 1L, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>13,760원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/buldak.jpg" alt="삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>16,400원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/dolce.jpg" alt="돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>47,000원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/gshock.jpg" alt="지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>58,120원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/warmer.jpg" alt="누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>9,800원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/beefset.jpg" alt="신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>23,940원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/doenjang.jpg" alt="해찬들 구수한 가정식 집된장, 3kg, 1개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">해찬들 구수한 가정식 집된장, 3kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>12,060원</div></article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/keyring.jpg" alt="귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개" width="56" height="56" loading="lazy" decoding="async" /><h3 class="deal-name">귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>14,000원</div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/jansport.jpg" alt="잔스포츠 하프 파인트 백팩" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">잔스포츠 하프 파인트 백팩</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>16,800<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/towel.jpg" alt="라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">라브릭 프리미엄 극세사 수건, 라이트 그레이, 10개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>19,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/mapjjal.jpg" alt="셰프애찬 청양 맵짤이, 225g, 2개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">셰프애찬 청양 맵짤이, 225g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>9,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/dove.jpg" alt="도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">도브 센스티브 뷰티 바 클렌징 비누, 90g, 3개입</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>3,480<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/hollys.jpg" alt="할리스 시그니처 아메리카노, 550ml, 6개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">할리스 시그니처 아메리카노, 550ml, 6개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>8,300<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/twix.jpg" alt="트윅스 미니스 초코바, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">트윅스 미니스 초코바, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>12,170<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/sausage.jpg" alt="천하장사 오리지날 간식 소시지, 990g, 2개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">천하장사 오리지날 간식 소시지, 990g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>14,770<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/soup.jpg" alt="더미식 황태콩나물국, 350g, 2개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">더미식 황태콩나물국, 350g, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>4,000<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/oliveoil.jpg" alt="페페브루노 엑스트라버진 올리브 오일, 1L, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">페페브루노 엑스트라버진 올리브 오일, 1L, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>13,760<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/buldak.jpg" alt="삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">삼양 멀티라면 불닭멀티 4종 기획세트 1호 (불닭+까르보+로제+4가지치즈) 각 멀티 1봉씩, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>16,400<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/dolce.jpg" alt="돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">돌체구스토 지니오S 베이직 캡슐 커피머신, 9784, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>47,000<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/gshock.jpg" alt="지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">지샥 WR 20BAR 남여 공용 프로텍션 스포츠 손목시계 GMA-S2100-1AJF</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>58,120<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/warmer.jpg" alt="누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh, 화이트</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>9,800<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/beefset.jpg" alt="신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">신씨네 푸짐한 소고기 모듬세트, 갈비살 200g + 안심살 200g + 안창살 300g + 우삼겹 400g, 1.1kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>23,940<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/doenjang.jpg" alt="해찬들 구수한 가정식 집된장, 3kg, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">해찬들 구수한 가정식 집된장, 3kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>12,060<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/keyring.jpg" alt="귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">귀여움 미니 인형 키링 세트 인형뽑기 미니 인형 50개세트, 50개</h3><div class="deal-meta"><span class="deal-date">2026.12.27</span></div><div class="deal-price"><small>핫딜가</small>14,000<span class="won">원</span></div></article>
     </section>
 
     <h2 class="section-title">12월 26일 올라온 특가 <small>6건</small></h2>
-    <p class="list-note">아래 가격은 각 상품 정보가 올라온 시점의 핫딜가입니다. 지금 시점의 실제 판매가와 다를 수 있어요.</p>
     <section class="deals">
-      <article class="deal"><img class="deal-thumb" src="thumbs/bread.jpg" alt="키즈웰 밀크 브레드 24p, 768g, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">키즈웰 밀크 브레드 24p, 768g, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>9,860원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/potatostick.jpg" alt="오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>7,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/hymune.jpg" alt="하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>19,360원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/egg.jpg" alt="일상미당 구운란, 대란, 30구, 2세트" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">일상미당 구운란, 대란, 30구, 2세트</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>14,935원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/dishwash.jpg" alt="스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>9,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/massager.jpg" alt="제스파 허리안 프로 마사지기 ZP5824, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">제스파 허리안 프로 마사지기 ZP5824, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.26</span></div>
-        <div class="deal-price"><small>핫딜가</small>47,800원</div>
-      </article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/bread.jpg" alt="키즈웰 밀크 브레드 24p, 768g, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">키즈웰 밀크 브레드 24p, 768g, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>9,860<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/potatostick.jpg" alt="오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">오즈랜드 리얼 생감자 스틱, 20g, 18봉, 1박스</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>7,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/hymune.jpg" alt="하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">하이뮨 프로틴 밸런스 음료 초코, 190ml, 24개</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>19,360<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/egg.jpg" alt="일상미당 구운란, 대란, 30구, 2세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">일상미당 구운란, 대란, 30구, 2세트</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>14,935<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/dishwash.jpg" alt="스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">스웨이 식기세척기 액체 캡슐 세제 레몬향 55입, 440g, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>9,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/massager.jpg" alt="제스파 허리안 프로 마사지기 ZP5824, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">제스파 허리안 프로 마사지기 ZP5824, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.26</span></div><div class="deal-price"><small>핫딜가</small>47,800<span class="won">원</span></div></article>
     </section>
 
     <h2 class="section-title">12월 25일 올라온 특가 <small>8건</small></h2>
     <section class="deals">
-      <article class="deal"><img class="deal-thumb" src="thumbs/yukgaejang.jpg" alt="비비고 육개장, 500g, 10개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">비비고 육개장, 500g, 10개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>24,160원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/kanu.jpg" alt="카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>11,400원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/cocopalm.jpg" alt="코코팜 피치핑크 복숭아, 340ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">코코팜 피치핑크 복숭아, 340ml, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>11,600원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/bichobi.jpg" alt="오리온 비쵸비 비스켓, 125g, 8개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">오리온 비쵸비 비스켓, 125g, 8개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>16,060원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/mise.jpg" alt="미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>9,130원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/kimchi.jpg" alt="맛장군 배추 포기김치, 3kg, 1박스" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">맛장군 배추 포기김치, 3kg, 1박스</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>11,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/toothpaste.jpg" alt="센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>15,380원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/hario.jpg" alt="HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.25</span></div>
-        <div class="deal-price"><small>핫딜가</small>12,860원</div>
-      </article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/yukgaejang.jpg" alt="비비고 육개장, 500g, 10개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">비비고 육개장, 500g, 10개</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>24,160<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/kanu.jpg" alt="카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">카누 다크 로스트 아메리카노 원두커피스틱, 1.6g, 60개입</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>11,400<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/cocopalm.jpg" alt="코코팜 피치핑크 복숭아, 340ml, 24개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">코코팜 피치핑크 복숭아, 340ml, 24개</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>11,600<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/bichobi.jpg" alt="오리온 비쵸비 비스켓, 125g, 8개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">오리온 비쵸비 비스켓, 125g, 8개</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>16,060<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/mise.jpg" alt="미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">미쟝센 컬링 에센스 2X 볼륨 컬 크림, 150ml, 2개</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>9,130<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/kimchi.jpg" alt="맛장군 배추 포기김치, 3kg, 1박스" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">맛장군 배추 포기김치, 3kg, 1박스</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>11,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/toothpaste.jpg" alt="센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">센토 프라임 고불소 구취케어 치약 120g 4개 + 잇몸케어 치약 120g 4개, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>15,380<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/hario.jpg" alt="HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">HARIO(하리오) 라운드 머그 2개 세트 RDM-1824, 360ml, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.25</span></div><div class="deal-price"><small>핫딜가</small>12,860<span class="won">원</span></div></article>
     </section>
 
     <h2 class="section-title">이번 주에 올라온 특가 <small>12월 21~24일</small></h2>
     <section class="deals">
-      <article class="deal"><img class="deal-thumb" src="thumbs/sbux.jpg" alt="스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
-        <div class="deal-price"><small>핫딜가</small>22,860원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/britz.jpg" alt="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
-        <div class="deal-price"><small>핫딜가</small>27,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/narangd.jpg" alt="나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
-        <div class="deal-price"><small>핫딜가</small>19,270원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/soysauce.jpg" alt="햇살담은 국간장, 1.7L, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">햇살담은 국간장, 1.7L, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
-        <div class="deal-price"><small>핫딜가</small>2,710원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/bulgogi.jpg" alt="요리락 양념 소불고기 (냉장), 1kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">요리락 양념 소불고기 (냉장), 1kg, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.24</span></div>
-        <div class="deal-price"><small>핫딜가</small>13,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/pepsi.jpg" alt="펩시 콜라, 210ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">펩시 콜라, 210ml, 30개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
-        <div class="deal-price"><small>핫딜가</small>9,890원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/gomgom.jpg" alt="곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
-        <div class="deal-price"><small>핫딜가</small>5,770원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/humidifier.jpg" alt="쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
-        <div class="deal-price"><small>핫딜가</small>61,800원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/laroche.jpg" alt="라로슈포제 시카플라스트 밤 B5, 100ml, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">라로슈포제 시카플라스트 밤 B5, 100ml, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.23</span></div>
-        <div class="deal-price"><small>핫딜가</small>18,350원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/sparkle.jpg" alt="스파클 생수, 무라벨, 1L, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">스파클 생수, 무라벨, 1L, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
-        <div class="deal-price"><small>핫딜가</small>7,060원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/samjin.jpg" alt="삼진어묵 꼬치사각 (냉동), 1.016kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">삼진어묵 꼬치사각 (냉동), 1.016kg, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
-        <div class="deal-price"><small>핫딜가</small>10,480원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/liberty.jpg" alt="리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
-        <div class="deal-price"><small>핫딜가</small>8,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/philips.jpg" alt="필립스 블렌더 3000 시리즈, HR2041/01" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">필립스 블렌더 3000 시리즈, HR2041/01</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.22</span></div>
-        <div class="deal-price"><small>핫딜가</small>29,110원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">초정탄산수, 190ml, 30개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
-        <div class="deal-price"><small>핫딜가</small>7,630원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/acv.jpg" alt="슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
-        <div class="deal-price"><small>핫딜가</small>16,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/toothbrush.jpg" alt="파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트</h3>
-        <div class="deal-meta"><span class="deal-date">2026.12.21</span></div>
-        <div class="deal-price"><small>핫딜가</small>9,600원</div>
-      </article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/sbux.jpg" alt="스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">스타벅스 카페모먼트 스무스 선물세트, 스무스 65g + 스무스 스틱 10p + 브라이트 스틱 10p x 2p + 머그 350ml, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.24</span></div><div class="deal-price"><small>핫딜가</small>22,860<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/britz.jpg" alt="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰, 블랙, BT10ANC</h3><div class="deal-meta"><span class="deal-date">2026.12.24</span></div><div class="deal-price"><small>핫딜가</small>27,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/narangd.jpg" alt="나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">나랑드사이다 제로 오리지널 30p + 파인애플 30p, 245ml, 1세트</h3><div class="deal-meta"><span class="deal-date">2026.12.24</span></div><div class="deal-price"><small>핫딜가</small>19,270<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/soysauce.jpg" alt="햇살담은 국간장, 1.7L, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">햇살담은 국간장, 1.7L, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.24</span></div><div class="deal-price"><small>핫딜가</small>2,710<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/bulgogi.jpg" alt="요리락 양념 소불고기 (냉장), 1kg, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">요리락 양념 소불고기 (냉장), 1kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.24</span></div><div class="deal-price"><small>핫딜가</small>13,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/pepsi.jpg" alt="펩시 콜라, 210ml, 30개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">펩시 콜라, 210ml, 30개</h3><div class="deal-meta"><span class="deal-date">2026.12.23</span></div><div class="deal-price"><small>핫딜가</small>9,890<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/gomgom.jpg" alt="곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">곰곰 두유원액 99.9%로 만든 두유 99.9, 190ml, 24개</h3><div class="deal-meta"><span class="deal-date">2026.12.23</span></div><div class="deal-price"><small>핫딜가</small>5,770<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/humidifier.jpg" alt="쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">쿠오레 따숩 하이브리드 가습 온풍기, CH-20H, 화이트, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.23</span></div><div class="deal-price"><small>핫딜가</small>61,800<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/laroche.jpg" alt="라로슈포제 시카플라스트 밤 B5, 100ml, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">라로슈포제 시카플라스트 밤 B5, 100ml, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.23</span></div><div class="deal-price"><small>핫딜가</small>18,350<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/sparkle.jpg" alt="스파클 생수, 무라벨, 1L, 24개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">스파클 생수, 무라벨, 1L, 24개</h3><div class="deal-meta"><span class="deal-date">2026.12.22</span></div><div class="deal-price"><small>핫딜가</small>7,060<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/samjin.jpg" alt="삼진어묵 꼬치사각 (냉동), 1.016kg, 1개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">삼진어묵 꼬치사각 (냉동), 1.016kg, 1개</h3><div class="deal-meta"><span class="deal-date">2026.12.22</span></div><div class="deal-price"><small>핫딜가</small>10,480<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/liberty.jpg" alt="리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">리버티 딥슬립 입는 오버나이트, 대형, 4매입, 5팩</h3><div class="deal-meta"><span class="deal-date">2026.12.22</span></div><div class="deal-price"><small>핫딜가</small>8,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/philips.jpg" alt="필립스 블렌더 3000 시리즈, HR2041/01" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">필립스 블렌더 3000 시리즈, HR2041/01</h3><div class="deal-meta"><span class="deal-date">2026.12.22</span></div><div class="deal-price"><small>핫딜가</small>29,110<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">초정탄산수, 190ml, 30개</h3><div class="deal-meta"><span class="deal-date">2026.12.21</span></div><div class="deal-price"><small>핫딜가</small>7,630<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/acv.jpg" alt="슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">슈가로로 애사비 스파클링 플러스 파인애플, 500ml, 24개</h3><div class="deal-meta"><span class="deal-date">2026.12.21</span></div><div class="deal-price"><small>핫딜가</small>16,900<span class="won">원</span></div></article>
+      <article class="deal"><img class="deal-thumb" src="thumbs/toothbrush.jpg" alt="파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트" width="60" height="60" loading="lazy" decoding="async" /><h3 class="deal-name">파이토메이드 저자극 초극세 프리미엄 칫솔, 10개입, 3세트</h3><div class="deal-meta"><span class="deal-date">2026.12.21</span></div><div class="deal-price"><small>핫딜가</small>9,600<span class="won">원</span></div></article>
     </section>
 
     <h2 class="section-title">이런 식으로 매일 가격 내려간 생필품 정보를 정리합니다</h2>
@@ -633,7 +579,7 @@
       </details>
       <details class="faq-item">
         <summary>어떤 업체가 운영하나요?</summary>
-        <p>개인사업자 에브리팜(대표 한동욱, 사업자등록번호 607-43-69753)이 운영합니다. 자세한 사업자 정보는 페이지 아래에 적어 두었습니다.</p>
+        <p>개인사업자 에브리팜(사업자등록번호 607-43-69753)이 운영합니다. 자세한 사업자 정보는 페이지 아래에 적어 두었습니다.</p>
       </details>
       <details class="faq-item">
         <summary>페이지에 있는 가격 그대로 살 수 있나요?</summary>
@@ -667,7 +613,6 @@
       <h2>운영사 사업자 정보</h2>
       <dl>
         <dt>상호</dt><dd><strong>에브리팜</strong></dd>
-        <dt>대표자</dt><dd>한동욱</dd>
         <dt>사업자등록번호</dt><dd>607-43-69753</dd>
         <dt>사업장 주소</dt><dd>경기도 용인시 수지구 문인로 57, 3층 301-라074호 (풍덕천동, 삼익상가)</dd>
         <dt>연락처</dt><dd>010-4058-7893</dd>
