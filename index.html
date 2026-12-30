@@ -134,6 +134,12 @@
       color: var(--muted);
       flex: none;
     }
+    .list-note {
+      margin: -2px 2px 8px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
     .deals {
       display: grid;
       gap: 7px;
@@ -149,6 +155,14 @@
       row-gap: 2px;
       align-items: center;
     }
+    a.deal {
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: transform 0.1s ease, background 0.12s ease;
+    }
+    a.deal:active { transform: scale(0.99); background: #f8fafc; }
     .deal-thumb {
       grid-column: 1;
       grid-row: 1 / 3;
@@ -308,83 +322,199 @@
       <div class="cta-note">가입·로그인 없이 바로 입장 · 언제든 나가기 가능 · 잡담 없는 알림 전용방</div>
     </section>
 
-    <h2 class="section-title">알림방에 올라온 최근 특가 <small>12.30 기준</small></h2>
+    <h2 class="section-title">알림방에 올라온 최근 특가 <small>12.29 ~ 12.28 · 38건</small></h2>
+    <p class="list-note">상품 카드를 누르면 초특가 핫딜 알림방(3번방)으로 바로 연결됩니다.</p>
     <section class="deals">
-      <article class="deal featured"><img class="deal-thumb" src="thumbs/chuljeong.jpg" alt="초정탄산수, 190ml, 30개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">초정탄산수, 190ml, 30개</h3>
-        <div class="deal-meta"><span class="deal-date">대표 특가</span><span class="deal-per">1캔 약 254원</span></div>
-        <div class="deal-price"><small>핫딜가</small>7,630원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1230nabe.jpg" alt="MYCHEF 밀푀유나베 &amp; 칼국수 밀키트 2~3인분, 1.05kg, 2개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">MYCHEF 밀푀유나베 &amp; 칼국수 밀키트 2~3인분, 1.05kg, 2개</h3>
-        <div class="deal-meta"><span class="deal-date">12.30</span></div>
-        <div class="deal-price"><small>핫딜가</small>17,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1230maesil.jpg" alt="초록매실 페트, 500ml, 20개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">초록매실 페트, 500ml, 20개</h3>
-        <div class="deal-meta"><span class="deal-date">12.30</span></div>
-        <div class="deal-price"><small>핫딜가</small>12,600원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1230blanc.jpg" alt="블랑카우 보습지속 모이스처 리페어 바디로션, 500ml, 2개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">블랑카우 보습지속 모이스처 리페어 바디로션, 500ml, 2개</h3>
-        <div class="deal-meta"><span class="deal-date">12.30</span></div>
-        <div class="deal-price"><small>핫딜가</small>18,300원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229wok.jpg" alt="바겐슈타이거 인덕션 포쿠스 IH 티타늄코팅 안눌러붙는 궁중팬, 20cm, 2개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">바겐슈타이거 인덕션 포쿠스 IH 티타늄코팅 안눌러붙는 궁중팬, 20cm, 2개</h3>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229gloves.jpg" alt="생활공작소 고무장갑 일반형, 딥그린, 중(M), 4세트" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">생활공작소 고무장갑 일반형, 딥그린, 중(M), 4세트</h3>
         <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>19,040원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229stanley.jpg" alt="스탠리 퀜처 플로우 스테이트 텀블러, 멜론, 1.18L, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">스탠리 퀜처 플로우 스테이트 텀블러, 멜론, 1.18L, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>24,570원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229yale.jpg" alt="YALE THINK PACK 백팩 45L" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">YALE THINK PACK 백팩 45L</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>48,110원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/toss1277753771.jpg" alt="휴플러스 두피 EMS 마사지기, CORDZERO-DP111, 실버, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">휴플러스 두피 EMS 마사지기, CORDZERO-DP111, 실버, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>42,900원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229actz.jpg" alt="액츠 퍼펙트 딥클린 액상세제 프레시 민트향 본품, 3.3L, 4개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">액츠 퍼펙트 딥클린 액상세제 프레시 민트향 본품, 3.3L, 4개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>25,970원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229locknlock.jpg" alt="락앤락 인터락 보관용기 1L, 1개입, 16개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">락앤락 인터락 보관용기 1L, 1개입, 16개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>22,300원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229ediya.jpg" alt="이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>12,920원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229fanta.jpg" alt="코카콜라 환타 오렌지, 300ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">코카콜라 환타 오렌지, 300ml, 24개</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>13,440원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/toss139852333.jpg" alt="사리원 송탄식 부대찌개, 400g, 4팩" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">사리원 송탄식 부대찌개, 400g, 4팩</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>13,010원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/toss2292965915.jpg" alt="국대 프리미엄 어묵탕, 230g, 5팩" width="56" height="56" loading="lazy" decoding="async" />
-        <h3 class="deal-name">국대 프리미엄 어묵탕, 230g, 5팩</h3>
-        <div class="deal-meta"><span class="deal-date">12.29</span></div>
-        <div class="deal-price"><small>핫딜가</small>10,910원</div>
-      </article>
-      <article class="deal"><img class="deal-thumb" src="thumbs/1229choco.jpg" alt="청우식품 쫀득초코칩 쿠키, 200g, 4개" width="56" height="56" loading="lazy" decoding="async" />
+        <div class="deal-price"><small>핫딜가</small>6,540원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229choco.jpg" alt="청우식품 쫀득초코칩 쿠키, 200g, 4개" width="56" height="56" loading="lazy" decoding="async" />
         <h3 class="deal-name">청우식품 쫀득초코칩 쿠키, 200g, 4개</h3>
         <div class="deal-meta"><span class="deal-date">12.29</span></div>
         <div class="deal-price"><small>핫딜가</small>6,590원</div>
-      </article>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229stanley.jpg" alt="스탠리 퀜처 플로우 스테이트 텀블러, 멜론, 1.18L, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">스탠리 퀜처 플로우 스테이트 텀블러, 멜론, 1.18L, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>24,570원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229ediya.jpg" alt="이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">이디야 더 진한 스페셜 골드블렌드 커피믹스, 12g, 100개입, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>12,920원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2292965915.jpg" alt="국대 프리미엄 어묵탕, 230g, 5팩" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">국대 프리미엄 어묵탕, 230g, 5팩</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>10,910원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss1277753771.jpg" alt="휴플러스 두피 EMS 마사지기, CORDZERO-DP111, 실버, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">휴플러스 두피 EMS 마사지기, CORDZERO-DP111, 실버, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>42,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229yale.jpg" alt="YALE THINK PACK 백팩 45L" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">YALE THINK PACK 백팩 45L</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>48,110원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss139852333.jpg" alt="사리원 송탄식 부대찌개, 400g, 4팩" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">사리원 송탄식 부대찌개, 400g, 4팩</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>13,010원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229socks.jpg" alt="두발로 여성용 에센셜 프리미엄 무지 중목 양말 10켤레 세트" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">두발로 여성용 에센셜 프리미엄 무지 중목 양말 10켤레 세트</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>6,990원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2718584359.jpg" alt="유한락스 욕실청소용, 900ml, 4개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">유한락스 욕실청소용, 900ml, 4개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>13,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229tofu.jpg" alt="풀무원 특등급 국산콩 두부 부침찌개 겸용, 300g, 2개입" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">풀무원 특등급 국산콩 두부 부침찌개 겸용, 300g, 2개입</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>2,970원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229actz.jpg" alt="액츠 퍼펙트 딥클린 액상세제 프레시 민트향 본품, 3.3L, 4개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">액츠 퍼펙트 딥클린 액상세제 프레시 민트향 본품, 3.3L, 4개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>25,970원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229umaibo.jpg" alt="우마이봉 파티타임 초코맛, 360g, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">우마이봉 파티타임 초코맛, 360g, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>13,820원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229fanta.jpg" alt="코카콜라 환타 오렌지, 300ml, 24개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">코카콜라 환타 오렌지, 300ml, 24개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>13,440원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229tkg.jpg" alt="돈키호테 순식간에 어디서나 TKG? 간장계란밥 소스 + 모모야 매울 것 같은데 맵지 않은 약간 매운 라유, 254g, 1세트" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">돈키호테 순식간에 어디서나 TKG? 간장계란밥 소스 + 모모야 매울 것 같은데 맵지 않은 약간 매운 라유, 254g, 1세트</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>10,760원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229locknlock.jpg" alt="락앤락 인터락 보관용기 1L, 1개입, 16개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">락앤락 인터락 보관용기 1L, 1개입, 16개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>22,300원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229pasta.jpg" alt="식자재왕 파스타 비노 링귀니, 500g, 3개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">식자재왕 파스타 비노 링귀니, 500g, 3개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>4,550원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229trolley.jpg" alt="이동식 틈새 트롤리, 화이트, 3단" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">이동식 틈새 트롤리, 화이트, 3단</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>5,860원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1229wok.jpg" alt="바겐슈타이거 인덕션 포쿠스 IH 티타늄코팅 안눌러붙는 궁중팬, 20cm, 2개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">바겐슈타이거 인덕션 포쿠스 IH 티타늄코팅 안눌러붙는 궁중팬, 20cm, 2개</h3>
+        <div class="deal-meta"><span class="deal-date">12.29</span></div>
+        <div class="deal-price"><small>핫딜가</small>19,040원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228homerun.jpg" alt="해태제과 홈런볼 초코, 41g, 16개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">해태제과 홈런볼 초코, 41g, 16개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>13,910원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228champre.jpg" alt="참프레 동물복지 인증 우리쌀 통살치킨 (냉동), 500g, 3개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">참프레 동물복지 인증 우리쌀 통살치킨 (냉동), 500g, 3개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>8,500원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228pocachip.jpg" alt="포카칩 오리온 황치즈, 60g, 10개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">포카칩 오리온 황치즈, 60g, 10개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>10,260원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228tender.jpg" alt="참프레 동물복지 인증 우리쌀 치킨텐더 (냉동), 500g, 2개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">참프레 동물복지 인증 우리쌀 치킨텐더 (냉동), 500g, 2개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>7,000원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228doraji.jpg" alt="도라지배즙 50포 배 도라지 생강 감초 대추 순수식품" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">도라지배즙 50포 배 도라지 생강 감초 대추 순수식품</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>19,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss682837277.jpg" alt="푸드앳홈 쌀떡국떡, 1kg, 3개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">푸드앳홈 쌀떡국떡, 1kg, 3개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>8,100원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2602109709.jpg" alt="산과들에 윤서의달밤, 30g, 20봉" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">산과들에 윤서의달밤, 30g, 20봉</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>9,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228ledwarmer.jpg" alt="누아트 LED 충전식 손난로 양면발열 손난로 보조배터리 5000mAh C타입, 화이트, HDF3" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">누아트 LED 충전식 손난로 양면발열 손난로 보조배터리 5000mAh C타입, 화이트, HDF3</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>9,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228vanilla.jpg" alt="바닐라코 클린 잇 제로 폼 클렌저, 150ml, 2개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">바닐라코 클린 잇 제로 폼 클렌저, 150ml, 2개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>8,800원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228salmon.jpg" alt="은하수산 노르웨이 연어필렛 스테이크용, 200g, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">은하수산 노르웨이 연어필렛 스테이크용, 200g, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>8,400원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228scallop.jpg" alt="아라보감 국산 생물 홍가리비 (냉장), 1.5kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">아라보감 국산 생물 홍가리비 (냉장), 1.5kg, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>8,590원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss81203517.jpg" alt="쟌슨빌 더진한 부대찌개, 500g, 3개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">쟌슨빌 더진한 부대찌개, 500g, 3개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>12,530원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228belkin.jpg" alt="벨킨 부스트업 프로 Qi2 15W 3in1 마그네틱 무선 충전 스탠드 WIZ023kr, 화이트(WIZ023krWH), 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">벨킨 부스트업 프로 Qi2 15W 3in1 마그네틱 무선 충전 스탠드 WIZ023kr, 화이트(WIZ023krWH), 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>69,710원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228lego.jpg" alt="레고 해리포터 76430 호그와트 부엉이 장" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">레고 해리포터 76430 호그와트 부엉이 장</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>64,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228apron.jpg" alt="스토리빙 바리스타 H형 방수 앞치마" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">스토리빙 바리스타 H형 방수 앞치마</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>1,230원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/1228egg.jpg" alt="조인 동물복지 백색 유정란, 30구, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">조인 동물복지 백색 유정란, 30구, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>7,100원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2799125279.jpg" alt="신효섭 사과품은 쭈꾸미 볶음, 300g, 6팩" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">신효섭 사과품은 쭈꾸미 볶음, 300g, 6팩</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>33,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2695196161.jpg" alt="갈매기살, 1kg, 1개" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">갈매기살, 1kg, 1개</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>12,900원</div>
+      </a>
+      <a class="deal" href="https://open.kakao.com/o/pCahGo2i" target="_blank" rel="noopener noreferrer" data-hit="card"><img class="deal-thumb" src="thumbs/toss2786237049.jpg" alt="베라 4ZERO 뽑아쓰는 미용티슈, 300매입, 6팩" width="56" height="56" loading="lazy" decoding="async" />
+        <h3 class="deal-name">베라 4ZERO 뽑아쓰는 미용티슈, 300매입, 6팩</h3>
+        <div class="deal-meta"><span class="deal-date">12.28</span></div>
+        <div class="deal-price"><small>핫딜가</small>7,490원</div>
+      </a>
     </section>
 
 
